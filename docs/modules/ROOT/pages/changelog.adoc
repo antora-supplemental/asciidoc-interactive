@@ -4,6 +4,13 @@
 
 Functional changes to the instruction-flow extension, newest first.
 
+== 0.1.0 - 2026-10-28
+
+=== First tagged release
+
+* First tag and GitHub release of `@antora-supplemental/instruction-flow` at `v0.1.0`. Pin it as `github:antora-supplemental/asciidoc-interactive#v0.1.0` instead of a branch or commit.
+* Includes the 2026-10-21 SoftNav boot fix below.
+
 == 2026-10-21
 
 === Live demo survives in-site navigation
