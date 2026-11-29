@@ -65,6 +65,8 @@ link:https://github.com/antora-supplemental/asciidoc-interactive/issues[Report B
 link:https://github.com/antora-supplemental/asciidoc-interactive/issues[Request Feature]
 endif::[]
 
+image::docs/modules/ROOT/images/instruction-flow-demo.png[Instruction flow live demo after choosing Linux,width=800]
+
 == About The Project
 
 Interactive, menu-style instruction flows for documentation (choose-your-path install guides, setup wizards, and similar content).

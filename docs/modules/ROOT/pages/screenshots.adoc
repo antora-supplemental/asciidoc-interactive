@@ -1,0 +1,12 @@
+= Screenshots
+:description: Real screenshots of the instruction-flow live demo.
+
+Live demo: https://docs.antora-supplemental.org/instruction-flow/1.0/demo/[Instruction flow live demo].
+
+== Start of the flow
+
+image::instruction-flow-start.png[Live demo asking the reader to choose an operating system,width=800]
+
+== After choosing Linux
+
+image::instruction-flow-demo.png[Live demo asking which package manager to use after Linux is selected,width=800]

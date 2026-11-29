@@ -2,3 +2,4 @@
 * xref:demo.adoc[Live demo]
 * xref:roadmap.adoc[Roadmap & TODO]
 * xref:changelog.adoc[Changelog]
+* xref:screenshots.adoc[Screenshots]
